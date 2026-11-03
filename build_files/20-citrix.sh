@@ -80,7 +80,12 @@ fi
 # --nodeps: skip dependency checking only.
 # --nopost: do NOT run the %post scriptlet implicitly; we run it ourselves
 #           right below, under our own control (see why).
-rpm -Uvh --nodeps --nopost "${RPM}"
+# --nosignature: Citrix does not sign this RPM at all. Fedora 44's rpm
+#           (6.0.2) installed it anyway; Fedora 45's rpm (6.1) enforces
+#           signatures and aborts with "does not verify: no signature".
+#           This skips only the signature check: the RPM's own digests are
+#           still verified, so a corrupted download still fails.
+rpm -Uvh --nodeps --nopost --nosignature "${RPM}"
 
 # --- Keep Citrix's bundled Ubuntu WebKit out of the image --------------------
 # integrate.sh (below) tries to "help" with the missing WebKit: when it cannot
