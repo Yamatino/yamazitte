@@ -14,7 +14,7 @@ COPY system_files /system_files
 # Stage 2: the actual OS image.
 #
 # Everything below runs on top of the same Bazzite image this machine already
-# boots (bazzite-nvidia-open:stable, Fedora 44), so a `bootc switch` to the
+# boots (bazzite-nvidia-open:stable, currently Fedora 45), so a `bootc switch` to the
 # result is a small delta: same kernel, same drivers, plus our layers.
 #
 # `:stable` is a moving tag. The Justfile builds with --pull=newer, so each

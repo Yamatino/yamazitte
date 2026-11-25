@@ -1,6 +1,6 @@
 # yamazitte
 
-Custom bootc image: `ghcr.io/ublue-os/bazzite-nvidia-open:stable` (Fedora 44) plus
+Custom bootc image: `ghcr.io/ublue-os/bazzite-nvidia-open:stable` (currently Fedora 45; it moves when Bazzite does) plus
 niri + Noctalia and Citrix Workspace. Published by CI to `ghcr.io/yamatino/yamazitte:latest`.
 The owner is learning bootc/Containerfiles through this repo: explain the *why* of
 changes, and keep scripts commented so the repo itself teaches.

@@ -1,7 +1,7 @@
 # yamazitte
 
 A personal [bootc](https://bootc.dev) image: Bazzite (NVIDIA open driver, KDE base,
-Fedora 44) plus the [niri](https://github.com/niri-wm/niri) scrollable-tiling
+Fedora 45 at the moment) plus the [niri](https://github.com/niri-wm/niri) scrollable-tiling
 compositor with the [Noctalia](https://noctalia.dev) shell, and Citrix Workspace.
 CI publishes it to `ghcr.io/yamatino/yamazitte:latest` on every push to `main` and
 once a day, so upstream Bazzite updates flow through automatically.
