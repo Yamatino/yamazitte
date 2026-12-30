@@ -25,9 +25,9 @@ fetch_verified() {
 # window is un-maximised again when a second one opens, so a single window
 # fills the monitor but two windows tile as usual. Started for every niri
 # session from /etc/niri/yamazitte.kdl.
-ONIRI_VERSION=1.3.10
+ONIRI_VERSION=1.3.13
 fetch_verified \
-    9c596810c61a7505a5b16b88f558fbb5cb86ade1d2e0454a9b0bd0d3dd2518fb \
+    a1f4dc222a8d1004dad73515d8cd7af6cee92e02d5a1c5335cd70077a94b160c \
     "https://github.com/Antiz96/oniri/releases/download/v${ONIRI_VERSION}/oniri-${ONIRI_VERSION}-x86_64" \
     /usr/bin/oniri
 chmod 0755 /usr/bin/oniri
